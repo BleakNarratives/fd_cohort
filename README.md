@@ -13,7 +13,7 @@ FanDuel Cohort Pro is a high-fidelity analytics dashboard designed for professio
 ## Structure
 - `/components`: UI units (Terminal, Stats, Transitions).
 - `/services`: API integration (Gemini, Local Bridge).
-- `/storage`: (Conceptual) Linked to `/storage/emulated/0/root_2025/fanduel_cohort`.
+- `/storage`: (Conceptual) Linked to `/sdcard/root_2025/fanduel_cohort`.
 
 ## Quick Start
 1. Ensure your API Key is set in the environment.

@@ -4,7 +4,7 @@
 **Methodology:** Natural Language Agentic Coding (NLAC)
 
 ## Phase 1: Contextual Immersion
-- User provided raw script path: `/storage/emulated/0/root_2025/fanduel_cohort`.
+- User provided raw script path: `/sdcard/root_2025/fanduel_cohort`.
 - Tone established: High-stakes, high-energy, "JaneBot" badass persona.
 - Goal: Create a dashboard that bridges local Python analytics with live Gemini-powered scouting.
 
